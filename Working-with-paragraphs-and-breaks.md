@@ -14,11 +14,6 @@ This sentence should be on a new line.
 
 This is a link to [Wikipedia](https://en.wikipedia.org/wiki/Main_Page).
 
-This is an image linked by using an URL  
-![Lion](https://en.wikipedia.org/wiki/Lion#/media/File:Lion_waiting_in_Namibia.jpg)
-
-This is a link to image from the repository - 
-
 These are different font formatting examples - 
 **Bold**
 _Italics_
@@ -37,3 +32,12 @@ This is an ordered list
 > Here, I am quoting myself.
 
 ***
+
+This is an image linked by using an URL  
+![Lion](https://goo.gl/images/gUe6bb)
+
+This is a link to image from the repository by using markdown syntax  
+[[https://github.com/bhaktiparanjpe/hello-world/blob/master/Capture001.png|alt=sample]]
+
+This is an image from the repository by using HTML for resizeing and alignment
+<a href="url"><img src="https://github.com/bhaktiparanjpe/hello-world/blob/master/Capture001.png" align="right" height="100" width="" ></a>
