@@ -14,7 +14,8 @@ This sentence should be on a new line.
 
 This is a link to [Wikipedia](https://en.wikipedia.org/wiki/Main_Page).
 
-This is an image linked by using an URL - ![Lion](This is an image linked by using an URL - https://goo.gl/images/ZgsRhY)
+This is an image linked by using an URL  
+![Lion](https://en.wikipedia.org/wiki/Lion#/media/File:Lion_waiting_in_Namibia.jpg)
 
 This is a link to image from the repository - 
 
