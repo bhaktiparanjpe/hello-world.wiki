@@ -19,8 +19,8 @@ This is an image linked by using an URL - ![Lion](This is an image linked by usi
 This is a link to image from the repository - 
 
 These are different font formatting examples - 
-**Bold  **
-_Italics  _
+**Bold**
+_Italics_
 `Code`
 
 This is an unordered list  
